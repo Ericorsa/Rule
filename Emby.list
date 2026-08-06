@@ -5,14 +5,14 @@
 #!tag=分流
 
 [Rule]
-DOMAIN,v1.uhdnow.com,Emby
-DOMAIN,global.uhdnow.com,Emby
-DOMAIN-SUFFIX,uhdnow.com,DIRECT
+DOMAIN,www.uhdnow.com,DIRECT
+DOMAIN,smart.uhdnow.com,DIRECT
+DOMAIN,speed.uhdnow.com,DIRECT
 DOMAIN-SUFFIX,uhdnow.online,DIRECT
-#DOMAIN,smart.uhdnow.com,DIRECT
-#DOMAIN,smart2.uhdnow.com,DIRECT
-#DOMAIN,valuecdn.uhdnow.online,DIRECT
-#DOMAIN,v1-vod1.uhdnow.com,DIRECT
+DOMAIN,global.uhdnow.com,PROXY
+DOMAIN,v1.uhdnow.com,PROXY
+DOMAIN,v1-vod1.uhdnow.com,PROXY
+DOMAIN,v1-vod2.uhdnow.com,PROXY
 DOMAIN,mlc.once.im,DIRECT
 
 DOMAIN,free.lilyemby.com,Emby
