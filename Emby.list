@@ -46,7 +46,6 @@ DOMAIN,x21.lilyemby.cc,DIRECT
 DOMAIN-SUFFIX,28.al,Emby
 DOMAIN-SUFFIX,startspoint.com,Emby
 DOMAIN-SUFFIX,qdz1.top,DIRECT
-DOMAIN-SUFFIX,rjf37.com,Emby
 DOMAIN-SUFFIX,xytx.org,Emby
 DOMAIN-SUFFIX,xylyra.com,DIRECT
 DOMAIN,emby.younoyes.com,Emby
@@ -54,14 +53,13 @@ DOMAIN,jp.younoyes.com,DIRECT
 DOMAIN,us.younoyes.com,DIRECT
 DOMAIN,misty.cx,Emby
 DOMAIN,emby.liminalnet.com,Emby
-DOMAIN,wcf.3msky.com,Emby
+DOMAIN,gcf.betop.uk,Emby
 DOMAIN,link00.okemby.org,Emby
 DOMAIN,link01.okemby.org,DIRECT
 DOMAIN,mi.miraiemby.com,Emby
 DOMAIN,mi2.miraiemby.com,DIRECT
 DOMAIN,mi3.miraiemby.com,DIRECT
 DOMAIN,emby.kongcheng666.dpdns.org,PROXY
-DOMAIN-SUFFIX,feiniu.lol,Emby
 DOMAIN,us.nanflix.net,Emby
 DOMAIN,emby.my,Emby
 DOMAIN,a.emby.my,DIRECT
@@ -70,3 +68,4 @@ DOMAIN,a.tiangou.xyz,DIRECT
 DOMAIN,yinhai.aiinyue.com,Emby
 DOMAIN,emby.sadchicktv.com,Emby
 DOMAIN,fych.feiyue.lol,Emby
+DOMAIN-SUFFIX,entertang.work,DIRECT
